@@ -8,25 +8,24 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Blush-Girls-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Blush-Girls-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Blush** — Discover Blush Girls Games
+**Blush** — Откройте для себя игры Румяна для девочек
 
-[**⬇ Download Blush APK**](https://github.com/WireonwebLabs/Blush-Girls-Games/releases/download/v15/Blush-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Blush-Girls-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/blush)
+[**⬇ Скачать Blush APK**](https://github.com/WireonwebLabs/Blush-Girls-Games/releases/download/v15/Blush-v15.apk) · [Все версии](https://github.com/WireonwebLabs/Blush-Girls-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/blush)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Blush banner" />
   <img src="assets/screenshot-1.png" width="230" alt="Blush screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="Blush screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="Blush screenshot 3" />
+  <img src="assets/screenshot-3.webp" width="230" alt="Blush screenshot 3" />
 </p>
 
 ## Возможности
 
-- **Why Players Choose Blush:** Weekly Content Updates: Fresh new mini-games are added regularly to keep the library exciting.
-- **Accessible Controls:** Super easy to play and navigate, making it a great choice for casual gamers of all skill levels.
-- **Vibrant Visuals:** Enjoy colorful graphics paired with smooth, satisfying gameplay mechanics.
-- **Offline Support:** No active internet connection required for the majority of the featured titles.
-- **Shared Leaderboards:** Challenge your friends and track your high scores on global leaderboards.
-- **Structured Progress:** Completely free to play with transparent in-game rewards.
+- **Доступные элементы управления:** В нее очень легко играть и ориентироваться, что делает ее отличным выбором для обычных игроков любого уровня подготовки.
+- **Яркие визуальные эффекты:** Наслаждайтесь красочной графикой в ​​сочетании с плавным и приятным игровым процессом.
+- **Оффлайн поддержка:** Для большинства представленных игр не требуется активное подключение к Интернету.
+- **Общие таблицы лидеров:** Бросьте вызов своим друзьям и отслеживайте свои рекорды в глобальных таблицах лидеров.
+- **Структурированный прогресс:** Совершенно бесплатно играть с прозрачными внутриигровыми наградами.
 
 ## Как установить
 
@@ -39,4 +38,4 @@
 
 Разработано [WireonwebLabs](https://wireonweblabs.netlify.app) · Поддержка: wireonweblabs@gmail.com
 
-<sub>Ключевые слова: blush, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Ключевые слова: краснеть, ретро и аркада, андроид игры, ретро игры, аркада, мобильные игры, скачать APK</sub>
